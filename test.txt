@@ -1,1 +1,907 @@
-Work&\?
+# cat /cache/recovery/last_kmsg
+<6>[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd042]
+<5>[    0.000000] Linux version 4.19.232 (txcz@txczhost2) (gcc version 6.3.1 20170404 (Linaro GCC 6.3-2017.05), GNU ld (Linaro_Binutils-2017.05) 2.27.0.20161019) #1803 SMP PREEMPT Thu Jul 24 16:48:00 CST 2025
+<6>[    0.000000] Machine model: Rockchip rk3326 ai voice assistant evb v11 board
+<6>[    0.000000] earlycon: uart8250 at MMIO32 0x00000000ff160000 (options '')
+<6>[    0.000000] bootconsole [uart8250] enabled
+<6>[    0.000000] cma: Reserved 16 MiB at 0x000000003f000000
+<7>[    0.000000] On node 0 totalpages: 259584
+<7>[    0.000000]   DMA32 zone: 4088 pages used for memmap
+<7>[    0.000000]   DMA32 zone: 0 pages reserved
+<7>[    0.000000]   DMA32 zone: 259584 pages, LIFO batch:63
+<6>[    0.000000] psci: probing for conduit method from DT.
+<6>[    0.000000] psci: PSCIv1.1 detected in firmware.
+<6>[    0.000000] psci: Using standard PSCI v0.2 function IDs
+<6>[    0.000000] psci: Trusted OS migration not required
+<6>[    0.000000] psci: SMC Calling Convention v1.2
+<6>[    0.000000] percpu: Embedded 24 pages/cpu s58968 r8192 d31144 u98304
+<7>[    0.000000] pcpu-alloc: s58968 r8192 d31144 u98304 alloc=24*4096
+<7>[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3
+<6>[    0.000000] Detected VIPT I-cache on CPU0
+<6>[    0.000000] Speculative Store Bypass Disable mitigation not required
+<6>[    0.000000] CPU features: kernel page table isolation forced OFF by kpti command line option
+<6>[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 255496
+<5>[    0.000000] Kernel command line: storagemedia=emmc androidboot.storagemedia=emmc androidboot.mode=normal  androidboot.dtb_idx=0 androidboot.dtbo_idx=0 androidboot.oem_unlocked=0 androidboot.serialno=c3d9b8674f4b94f6 console=ttyFIQ0 firmware_class.path=/vendor/etc/firmware init=/init rootwait ro loop.max_part=7 androidboot.console=ttyFIQ0 androidboot.wificountrycode=CN androidboot.hardware=rk30board androidboot.boot_devices=ff390000.dwmmc,ff3b0000.nandc,ff390000.mmc androidboot.selinux=permissive androidboot.console=ttyFIQ0 androidboot.wificountrycode=CN androidboot.hardware=rk30board androidboot.boot_devices=ff390000.dwmmc,ff3b0000.nandc,ff390000.mmc androidboot.selinux=permissive earlycon=uart8250,mmio32,0xff160000 androidboot.baseband=N/A androidboot.veritymode=enforcing kpti=0
+<6>[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes)
+<6>[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes)
+<6>[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+<6>[    0.000000] Memory: 914004K/1038336K available (15934K kernel code, 2160K rwdata, 9468K rodata, 4160K init, 950K bss, 107948K reserved, 16384K cma-reserved)
+<6>[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+<6>[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+<6>[    0.000000] rcu:  RCU restricting CPUs from NR_CPUS=8 to nr_cpu_ids=4.
+<6>[    0.000000]       Tasks RCU enabled.
+<6>[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+<6>[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+<6>[    0.000000] GIC: Using split EOI/Deactivate mode
+<5>[    0.000000] random: random: get_random_bytes called from start_kernel+0x36c/0x4f0 with crng_init=0
+<6>[    0.000000] arch_timer: cp15 timer(s) running at 24.00MHz (phys).
+<6>[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+<6>[    0.000008] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+<6>[    0.002298] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=80000)
+<6>[    0.003254] pid_max: default: 32768 minimum: 301
+<6>[    0.003898] Security Framework initialized
+<6>[    0.004289] SELinux:  Initializing.
+<6>[    0.004784] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes)
+<6>[    0.005416] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes)
+<6>[    0.008472] ASID allocator initialised with 32768 entries
+<6>[    0.009158] rcu: Hierarchical SRCU implementation.
+<6>[    0.011962] smp: Bringing up secondary CPUs ...
+<6>[    0.014124] Detected VIPT I-cache on CPU1
+<6>[    0.014220] CPU1: Booted secondary processor 0x0000000001 [0x410fd042]
+<6>[    0.016240] Detected VIPT I-cache on CPU2
+<6>[    0.016330] CPU2: Booted secondary processor 0x0000000002 [0x410fd042]
+<6>[    0.018410] Detected VIPT I-cache on CPU3
+<6>[    0.018500] CPU3: Booted secondary processor 0x0000000003 [0x410fd042]
+<6>[    0.018730] smp: Brought up 1 node, 4 CPUs
+<6>[    0.022059] SMP: Total of 4 processors activated.
+<6>[    0.022500] CPU features: detected: 32-bit EL0 Support
+<6>[    0.029219] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+<6>[    0.030022] CPU: All CPU(s) started at EL2
+<6>[    0.030460] alternatives: patching kernel code
+<6>[    0.032677] devtmpfs: initialized
+<6>[    0.064010] Trying to unpack rootfs image as initramfs...
+<5>[    0.065174] Registered cp15_barrier emulation handler
+<5>[    0.065655] Registered setend emulation handler
+<6>[    0.066694] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+<6>[    0.067605] futex hash table entries: 1024 (order: 4, 65536 bytes)
+<6>[    0.069120] pinctrl core: initialized pinctrl subsystem
+<6>[    0.071674] NET: Registered protocol family 16
+<6>[    0.073914] schedtune: configured to support 6 boost groups
+<6>[    0.074696] audit: initializing netlink subsys (disabled)
+<5>[    0.075501] audit: type=2000 audit(0.073:1): state=initialized audit_enabled=0 res=1
+<6>[    0.077477] cpuidle: using governor menu
+<6>[    0.077882] Registered FIQ tty driver
+<6>[    0.079977] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+<6>[    0.082847] DMA: preallocated 256 KiB pool for atomic allocations
+<6>[    0.086813] ramoops: dmesg-0      0x20000@0x0000000000110000
+<6>[    0.087342] ramoops: console      0x80000@0x0000000000130000
+<6>[    0.087842] ramoops: pmsg 0x50000@0x00000000001b0000
+<6>[    0.088918] console [pstore-1] enabled
+<6>[    0.089612] pstore: Registered ramoops as persistent store backend
+<6>[    0.090194] ramoops: attached 0xf0000@0x110000, ecc: 0/0
+<6>[    0.127115] rockchip-gpio ff040000.gpio0: probed gpio0 (ff040000.gpio0)
+<6>[    0.128582] rockchip-gpio ff250000.gpio1: probed gpio1 (ff250000.gpio1)
+<6>[    0.130059] rockchip-gpio ff260000.gpio2: probed gpio2 (ff260000.gpio2)
+<6>[    0.131473] rockchip-gpio ff270000.gpio3: probed gpio3 (ff270000.gpio3)
+<6>[    0.132200] rockchip-pinctrl pinctrl: probed pinctrl
+<6>[    0.156029] cryptd: max_cpu_qlen set to 1000
+<6>[    0.164728] rk_iommu ff442800.iommu: version = 1
+<6>[    0.165919] rk_iommu ff440440.iommu: version = 1
+<6>[    0.166894] rk_iommu ff460f00.iommu: version = 1
+<6>[    0.167738] rk_iommu ff470f00.iommu: version = 1
+<6>[    0.168590] rk_iommu ff4a8000.iommu: version = 1
+<5>[    0.170241] SCSI subsystem initialized
+<7>[    0.170675] libata version 3.00 loaded.
+<6>[    0.171002] usbcore: registered new interface driver usbfs
+<6>[    0.171590] usbcore: registered new interface driver hub
+<6>[    0.172153] usbcore: registered new device driver usb
+<6>[    0.173166] media: Linux media interface: v0.10
+<6>[    0.173708] videodev: Linux video capture interface: v2.00
+<4>[    0.174362] sysfs: cannot create duplicate filename '/class/hdmirx'
+<4>[    0.174955] CPU: 1 PID: 1 Comm: swapper/0 Not tainted 4.19.232 #1803
+<4>[    0.175546] Hardware name: Rockchip rk3326 ai voice assistant evb v11 board (DT)
+<4>[    0.176232] Call trace:
+<4>[    0.176485]  dump_backtrace+0x0/0x178
+<4>[    0.176835]  show_stack+0x14/0x20
+<4>[    0.177155]  dump_stack+0x94/0xb4
+<4>[    0.177477]  sysfs_warn_dup+0x64/0x80
+<4>[    0.177828]  sysfs_create_dir_ns+0xdc/0xf8
+<4>[    0.178222]  kobject_add_internal+0xa0/0x288
+<4>[    0.178629]  kset_register+0x50/0x80
+<4>[    0.178975]  __class_register+0xc0/0x160
+<4>[    0.179350]  __class_create+0x54/0x88
+<4>[    0.179704]  rk_hdmirx_class_init+0x28/0x40
+<4>[    0.180104]  do_one_initcall+0x48/0x240
+<4>[    0.180471]  kernel_init_freeable+0x220/0x38c
+<4>[    0.180884]  kernel_init+0x10/0x108
+<4>[    0.181218]  ret_from_fork+0x10/0x18
+<3>[    0.181593] kobject_add_internal failed for hdmirx with -EEXIST, don't try to register things with the same name in the same directory.
+<6>[    0.182762] pps_core: LinuxPPS API ver. 1 registered
+<6>[    0.183227] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+<6>[    0.184093] PTP clock support registered
+<6>[    0.185007] arm-scmi firmware:scmi: SCMI Protocol v2.0 'rockchip:' Firmware version 0x0
+<6>[    0.189844] Advanced Linux Sound Architecture Driver Initialized.
+<6>[    0.191205] Bluetooth: Core ver 2.22
+<6>[    0.191614] NET: Registered protocol family 31
+<6>[    0.192033] Bluetooth: HCI device and connection manager initialized
+<6>[    0.192632] Bluetooth: HCI socket layer initialized
+<6>[    0.193093] Bluetooth: L2CAP socket layer initialized
+<6>[    0.193612] Bluetooth: SCO socket layer initialized
+<6>[    0.195793] rockchip-cpuinfo cpuinfo: SoC         : 33260001
+<6>[    0.196281] rockchip-cpuinfo cpuinfo: Serial              : a6770aa3bf46259f
+<6>[    0.199273] clocksource: Switched to clocksource arch_sys_counter
+<5>[    0.355497] VFS: Disk quotas dquot_6.6.0
+<6>[    0.356024] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+<4>[    0.359011] thermal thermal_zone1: power_allocator: sustainable_power will be estimated
+<6>[    0.360300] NET: Registered protocol family 2
+<6>[    0.360901] IP idents hash table entries: 16384 (order: 5, 131072 bytes)
+<6>[    0.363188] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes)
+<6>[    0.363940] TCP established hash table entries: 8192 (order: 4, 65536 bytes)
+<6>[    0.364741] TCP bind hash table entries: 8192 (order: 5, 131072 bytes)
+<6>[    0.365545] TCP: Hash tables configured (established 8192 bind 8192)
+<6>[    0.366408] UDP hash table entries: 512 (order: 2, 16384 bytes)
+<6>[    0.367009] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes)
+<6>[    0.367846] NET: Registered protocol family 1
+<7>[    0.369348] PCI: CLS 0 bytes, default 64
+<6>[    0.372750] hw perfevents: enabled with armv8_cortex_a53 PMU driver, 7 counters available
+<5>[    0.376629] Initialise system trusted keyrings
+<6>[    0.377404] workingset: timestamp_bits=45 max_order=18 bucket_order=0
+<6>[    0.388601] utf8_selftest: All 154 tests passed
+<6>[    0.389044] fuse init (API version 7.27)
+<6>[    0.391366] exFAT: file-system version 5.8-2arter97
+<6>[    0.392763]
+<6>[    0.392763] TEE Core Framework initialization (ver 1:0.1)
+<6>[    0.393440] TEE armv7 Driver initialization
+<6>[    0.394517] tz_tee_probe: name="armv7sec", id=0, pdev_name="armv7sec.0"
+<6>[    0.395138] TEE core: Alloc the misc device "opteearmtz00" (id=0)
+<6>[    0.396175] TEE Core: Register the misc device "opteearmtz00" (id=0,minor=62)
+<5>[    0.399755] Key type asymmetric registered
+<5>[    0.400149] Asymmetric key parser 'x509' registered
+<6>[    0.400664] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 242)
+<6>[    0.401354] io scheduler noop registered
+<6>[    0.401973] io scheduler cfq registered (default)
+<6>[    0.402418] io scheduler mq-deadline registered
+<6>[    0.402873] io scheduler kyber registered
+<6>[    0.403425] io scheduler bfq registered
+<6>[    0.407458] phy phy-ff2c0000.syscon:usb2-phy@100.1: Linked as a consumer to regulator.12
+<4>[    0.418016] pwm-backlight backlight: backlight supply power not found, using dummy regulator
+<6>[    0.418962] pwm-backlight backlight: Linked as a consumer to regulator.0
+<3>[    0.419642] of_pwm_get(): can't parse "pwms" property
+<3>[    0.420122] pwm-backlight backlight: unable to request PWM
+<6>[    0.420724] pwm-backlight backlight: Dropping the link to regulator.0
+<4>[    0.421373] pwm-backlight: probe of backlight failed with error -2
+<6>[    0.422434] iep: Module initialized.
+<6>[    0.423061] mpp_service mpp-srv: 423b5d4 author: username 2024-11-26 hason diff new branch
+<6>[    0.423832] mpp_service mpp-srv: probe start
+<6>[    0.425368] iommu: Adding device ff440000.hevc to group 1
+<6>[    0.425910] mpp_rkvdec ff440000.hevc: Linked as a consumer to ff440440.iommu
+<6>[    0.426945] mpp_rkvdec ff440000.hevc: probing start
+<3>[    0.427821] rkvdec_init:1219: failed on clk_get clk_cabac
+<3>[    0.428328] rkvdec_init:1222: failed on clk_get clk_hevc_cabac
+<6>[    0.428899] mpp_rkvdec ff440000.hevc: reset_group->rw_sem_on=0
+<6>[    0.429496] mpp_rkvdec ff440000.hevc: reset_group->rw_sem_on=0
+<3>[    0.430090] mpp_rkvdec ff440000.hevc: shared_video_cabac is not found!
+<3>[    0.430696] rkvdec_init:1250: No cabac reset resource define
+<3>[    0.431228] mpp_rkvdec ff440000.hevc: shared_video_hevc_cabac is not found!
+<3>[    0.431874] rkvdec_init:1253: No hevc cabac reset resource define
+<6>[    0.432927] mpp_rkvdec ff440000.hevc: probing finish
+<6>[    0.435349] iommu: Adding device ff442400.vdpu to group 0
+<6>[    0.435892] mpp_vdpu2 ff442400.vdpu: Linked as a consumer to ff442800.iommu
+<6>[    0.436776] mpp_vdpu2 ff442400.vdpu: probe device
+<6>[    0.437644] mpp_vdpu2 ff442400.vdpu: reset_group->rw_sem_on=0
+<6>[    0.438192] mpp_vdpu2 ff442400.vdpu: reset_group->rw_sem_on=0
+<6>[    0.439123] mpp_vdpu2 ff442400.vdpu: probing finish
+<6>[    0.440425] iommu: Adding device ff442000.vepu to group 0
+<6>[    0.440963] mpp_vepu2 ff442000.vepu: Linked as a consumer to ff442800.iommu
+<6>[    0.441694] mpp_vepu2 ff442000.vepu: probe device
+<6>[    0.442492] mpp_vepu2 ff442000.vepu: reset_group->rw_sem_on=0
+<6>[    0.443098] mpp_vepu2 ff442000.vepu: reset_group->rw_sem_on=0
+<6>[    0.443964] mpp_vepu2 ff442000.vepu: probing finish
+<6>[    0.446390] mpp_service mpp-srv: probe success
+<6>[    0.453842] dma-pl330 ff240000.dmac: Loaded driver for PL330 DMAC-241330
+<6>[    0.454490] dma-pl330 ff240000.dmac:      DBUFF-128x8bytes Num_Chans-8 Num_Peri-32 Num_Events-16
+<6>[    0.457159] rockchip-system-monitor rockchip-system-monitor: system monitor probe
+<6>[    0.458582] vdd_arm: supplied by regulator-dummy
+<6>[    0.460403] Serial: 8250/16550 driver, 10 ports, IRQ sharing disabled
+<6>[    0.461928] ff158000.serial: ttyS1 at MMIO 0xff158000 (irq = 13, base_baud = 2500000) is a 16550A
+<5>[    0.465244] random: fast init done
+<6>[    0.465780] iommu: Adding device ff460000.vop to group 2
+<5>[    0.466200] random: crng init done
+<6>[    0.466355] rockchip-vop ff460000.vop: Linked as a consumer to ff460f00.iommu
+<6>[    0.467695] iommu: Adding device ff470000.vop to group 3
+<6>[    0.468220] rockchip-vop ff470000.vop: Linked as a consumer to ff470f00.iommu
+<6>[    0.474742] rockchip-drm display-subsystem: Linked as a consumer to ff460000.vop
+<6>[    0.475456] rockchip-drm display-subsystem: Linked as a consumer to ff470000.vop
+<6>[    0.476858] rockchip-drm display-subsystem: Linked as a consumer to ff140000.syscon:lvds
+<6>[    0.481518] rockchip-drm display-subsystem: devfreq is not set
+<6>[    0.482593] rockchip-drm display-subsystem: bound ff460000.vop (ops vop_component_ops)
+<6>[    0.483580] rockchip-drm display-subsystem: bound ff470000.vop (ops vop_component_ops)
+<4>[    0.486980] hason test boot mode=: coldboot,is_boot_mode=0
+<4>[    0.487490] Boot mode: coldboot
+<3>[    0.488313] .. rk pwm remotectl v2.0 init
+<4>[    0.488816] remotectl: remote pwm id=0x1;pwm_irq=16
+<6>[    0.489665] input: ff200010.pwm as /devices/platform/ff200010.pwm/input/input0
+<4>[    0.490559] remotectl: pwm_freq=1562500 ;ddata->pwm_freq_nstime =640
+<6>[    0.491150] remotectl-pwm ff200010.pwm: pwm version is 0x2020000
+<3>[    0.491719] remotectl-pwm ff200010.pwm: cannot find PWR IRQ
+<6>[    0.492260] remotectl-pwm ff200010.pwm: Support ATF Wakeup
+<4>[    0.493429] hason test adc_keys_probe
+<4>[    0.494140] hason in gpio-key probe
+<4>[    0.494634] hason bdata->gpiod is 0
+<6>[    0.494955] input: gpio-keys as /devices/platform/gpio-keys/input/input1
+<4>[    0.500719] hason in panel_simple_probe
+<4>[    0.500775] panel-simple panel: panel supply power not found, using dummy regulator
+<6>[    0.501956] panel-simple panel: Linked as a consumer to regulator.0
+<4>[    0.502563] panel-simple panel: panel supply vsp not found, using dummy regulator
+<4>[    0.503528] panel-simple panel: panel supply vsn not found, using dummy regulator
+<6>[    1.928288] mali ff400000.gpu: Kernel DDK version g7p1-01bet0
+<6>[    1.929045] mali ff400000.gpu: Linked as a consumer to regulator.2
+<3>[    1.929805] mali ff400000.gpu: dev_pm_opp_set_regulators: no regulator (shadercores) found: -19
+<3>[    1.930681] mali ff400000.gpu: Failed to get gpu_leakage
+<6>[    1.931803] mali ff400000.gpu: avs=0
+<4>[    1.932156] W : [File] : drivers/gpu/arm/bifrost/platform/rk/mali_kbase_config_rk.c; [Line] : 112; [Func] : kbase_platform_rk_init(); power-off-delay-ms not available.
+<4>[    1.933689] cacheinfo: Unable to detect cache hierarchy for CPU 0
+<6>[    1.934179] mali ff400000.gpu: GPU identified as 0x3 arch 7.0.9 r0p0 status 0
+<6>[    1.935063] mali ff400000.gpu: No priority control manager is configured
+<6>[    1.935691] mali ff400000.gpu: No memory group manager is configured
+<6>[    1.937411] mali ff400000.gpu: l=-2147483648 h=2147483647 hyst=0 l_limit=0 h_limit=0 h_table=0
+<6>[    1.938925] mali ff400000.gpu: Using configured power model mali-simple-power-model, and fallback mali-simple-power-model
+<6>[    1.941937] mali ff400000.gpu: Probed as mali0
+<6>[    1.949395] brd: module loaded
+<6>[    1.976256] loop: module loaded
+<6>[    1.977402] zram: Added device: zram0
+<4>[    1.978574] hason in usb-cam-gpio motor probe
+<6>[    1.978792] usb_cam_gpio rk_motor: usb_cam_gpio_probe success
+<4>[    1.981113] system_heap_create,837, dma32 remain 0x0
+<6>[    1.983405] SCSI Media Changer driver v0.25
+<6>[    1.987987] tun: Universal TUN/TAP device driver, 1.6
+<6>[    1.989624] PPP generic driver version 2.4.2
+<6>[    1.990291] PPP BSD Compression module registered
+<6>[    1.990729] PPP Deflate Compression module registered
+<6>[    1.991236] PPP MPPE Compression module registered
+<6>[    1.991680] NET: Registered protocol family 24
+<6>[    1.992113] PPTP driver version 0.8.5
+<6>[    1.992861] SLIP: version 0.8.4-NET3.019-NEWTTY (dynamic channels, max=256) (6 bit encapsulation enabled).
+<6>[    1.993738] CSLIP: code copyright 1989 Regents of the University of California.
+<6>[    1.994540] usbcore: registered new interface driver catc
+<6>[    1.995100] usbcore: registered new interface driver kaweth
+<6>[    1.995614] pegasus: v0.9.3 (2013/04/25), Pegasus/Pegasus II USB Ethernet driver
+<6>[    1.996377] usbcore: registered new interface driver pegasus
+<6>[    1.996952] usbcore: registered new interface driver rtl8150
+<6>[    1.997545] usbcore: registered new interface driver r8152
+<6>[    1.998048] hso: drivers/net/usb/hso.c: Option Wireless
+<6>[    1.998622] usbcore: registered new interface driver hso
+<6>[    1.999170] usbcore: registered new interface driver asix
+<6>[    1.999764] usbcore: registered new interface driver ax88179_178a
+<6>[    2.000388] usbcore: registered new interface driver cdc_ether
+<6>[    2.000978] usbcore: registered new interface driver cdc_eem
+<6>[    2.001557] usbcore: registered new interface driver dm9601
+<6>[    2.002140] usbcore: registered new interface driver smsc75xx
+<6>[    2.002773] usbcore: registered new interface driver smsc95xx
+<6>[    2.003361] usbcore: registered new interface driver gl620a
+<6>[    2.003929] usbcore: registered new interface driver net1080
+<6>[    2.004503] usbcore: registered new interface driver plusb
+<6>[    2.005066] usbcore: registered new interface driver rndis_host
+<6>[    2.005674] usbcore: registered new interface driver cdc_subset
+<6>[    2.006317] usbcore: registered new interface driver zaurus
+<6>[    2.006889] usbcore: registered new interface driver MOSCHIP usb-ethernet driver
+<6>[    2.007635] usbcore: registered new interface driver int51x1
+<6>[    2.008215] usbcore: registered new interface driver kalmia
+<6>[    2.008817] usbcore: registered new interface driver ipheth
+<6>[    2.009422] usbcore: registered new interface driver sierra_net
+<6>[    2.010028] usbcore: registered new interface driver cx82310_eth
+<6>[    2.010648] usbcore: registered new interface driver cdc_ncm
+<6>[    2.011234] usbcore: registered new interface driver qmi_wwan
+<6>[    2.011820] usbcore: registered new interface driver cdc_mbim
+<4>[    2.014589] dwc2 ff300000.usb: ff300000.usb supply vusb_d not found, using dummy regulator
+<6>[    2.015484] dwc2 ff300000.usb: Linked as a consumer to regulator.0
+<4>[    2.016125] dwc2 ff300000.usb: ff300000.usb supply vusb_a not found, using dummy regulator
+<4>[    2.146045] dwc2 ff300000.usb: dwc2_check_params: Invalid parameter lpm_clock_gating=1
+<4>[    2.146796] dwc2 ff300000.usb: dwc2_check_params: Invalid parameter besl=1
+<4>[    2.147424] dwc2 ff300000.usb: dwc2_check_params: Invalid parameter hird_threshold_en=1
+<6>[    2.148187] dwc2 ff300000.usb: EPs: 10, dedicated fifos, 972 entries in SPRAM
+<6>[    2.150064] dwc2 ff300000.usb: DWC OTG Controller
+<6>[    2.150541] dwc2 ff300000.usb: new USB bus registered, assigned bus number 1
+<6>[    2.151235] dwc2 ff300000.usb: irq 21, io mem 0xff300000
+<6>[    2.152034] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 4.19
+<6>[    2.152848] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+<6>[    2.153511] usb usb1: Product: DWC OTG Controller
+<6>[    2.153947] usb usb1: Manufacturer: Linux 4.19.232 dwc2_hsotg
+<6>[    2.154476] usb usb1: SerialNumber: ff300000.usb
+<6>[    2.155817] hub 1-0:1.0: USB hub found
+<6>[    2.156268] hub 1-0:1.0: 1 port detected
+<6>[    2.819469] phy phy-ff2c0000.syscon:usb2-phy@100.1: charger = USB_DCP_CHARGER
+<6>[    2.821132] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+<6>[    2.821740] ehci-pci: EHCI PCI platform driver
+<6>[    2.822267] ehci-platform: EHCI generic platform driver
+<6>[    2.823430] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+<6>[    2.824030] ohci-platform: OHCI generic platform driver
+<6>[    2.826024] usbcore: registered new interface driver cdc_acm
+<6>[    2.826549] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+<6>[    2.827385] usbcore: registered new interface driver usblp
+<6>[    2.827958] usbcore: registered new interface driver cdc_wdm
+<6>[    2.828854] usbcore: registered new interface driver uas
+<6>[    2.829484] usbcore: registered new interface driver usb-storage
+<6>[    2.830090] usbcore: registered new interface driver ums-alauda
+<6>[    2.830699] usbcore: registered new interface driver ums-cypress
+<6>[    2.831305] usbcore: registered new interface driver ums-datafab
+<6>[    2.831916] usbcore: registered new interface driver ums_eneub6250
+<6>[    2.832534] usbcore: registered new interface driver ums-freecom
+<6>[    2.833184] usbcore: registered new interface driver ums-isd200
+<6>[    2.833785] usbcore: registered new interface driver ums-jumpshot
+<6>[    2.834397] usbcore: registered new interface driver ums-karma
+<6>[    2.834997] usbcore: registered new interface driver ums-onetouch
+<6>[    2.835609] usbcore: registered new interface driver ums-sddr09
+<6>[    2.836242] usbcore: registered new interface driver ums-sddr55
+<6>[    2.836847] usbcore: registered new interface driver ums-usbat
+<6>[    2.837521] usbcore: registered new interface driver usbserial_generic
+<6>[    2.838153] usbserial: USB Serial support registered for generic
+<6>[    2.838767] usbcore: registered new interface driver option
+<6>[    2.839359] usbserial: USB Serial support registered for GSM modem (1-port)
+<6>[    2.840142] usbcore: registered new interface driver trancevibrator
+<6>[    2.841545] usbcore: registered new interface driver xpad
+<6>[    2.842117] usbcore: registered new interface driver usb_acecad
+<6>[    2.842786] usbcore: registered new interface driver aiptek
+<6>[    2.843365] usbcore: registered new interface driver gtco
+<6>[    2.843921] usbcore: registered new interface driver hanwang
+<6>[    2.844500] usbcore: registered new interface driver kbtab
+<6>[    2.845678] cyttsp5_loader_init: Parade TTSP FW Loader Driver (Built TTDA.03.08.874312) rc=0
+<6>[    2.846489] cyttsp5_device_access_init: Parade TTSP Device Access Driver (Built TTDA.03.08.874312) rc=0
+<6>[    2.849538] i2c /dev entries driver
+<4>[    2.850423] rk3x-i2c ff180000.i2c: irq in STATE_IDLE, ipd = 0x61
+<6>[    2.851768] gsensor_mma7660 0-004c: sensor_register_device: mma7660, id = 18
+<6>[    2.852421] i2c i2c-0: sensor_probe: gs_mma7660,00000000cf167b94
+<6>[    2.853097] gsensor_mma7660 0-004c: sensor_chip_init:gs_mma7660:devid=0x0,ops=0x00000000fd6fd4ed
+<3>[    2.854240] gsensor_mma7660 0-004c: sensor_active:fail to active sensor
+<3>[    2.854850] gsensor_mma7660 0-004c: sensor_init:line=82,error
+<3>[    2.855382] gsensor_mma7660 0-004c: sensor_initial:fail to init sensor
+<3>[    2.856004] gsensor_mma7660 0-004c: sensor_chip_init:fail to init sensor
+<3>[    2.856620] i2c i2c-0: sensor_probe failed -517
+<3>[    2.856620]
+<6>[    2.857551] gsensor_sc7a20 0-0019: sensor_register_device: gs_sc7a20, id = 21
+<6>[    2.858210] i2c i2c-0: sensor_probe: gs_sc7a20,00000000c06dbc80
+<6>[    2.858811] gsensor_sc7a20 0-0019: sensor_chip_init:gs_sc7a20:devid=0x0,ops=0x000000008a54b136
+<4>[    2.859655] aaaaa sensor_init:line=1465
+<4>[    2.860013] sensor_active:reg=0x20,reg_ctrl=0x7,enable=0
+<4>[    2.860679] sensor_active:fail to active sensor
+<4>[    2.861104] sensor_init:line=1470,error
+<3>[    2.861464] gsensor_sc7a20 0-0019: sensor_initial:fail to init sensor
+<3>[    2.862057] gsensor_sc7a20 0-0019: sensor_chip_init:fail to init sensor
+<3>[    2.862692] i2c i2c-0: sensor_probe failed -517
+<3>[    2.862692]
+<6>[    2.863682] gsensor_stk8baxx 0-0018: sensor_register_device: gs_stk8baxx, id = 33
+<6>[    2.864377] i2c i2c-0: sensor_probe: gs_stk8baxx,000000001993930e
+<6>[    2.864999] gsensor_stk8baxx 0-0018: sensor_chip_init:gs_stk8baxx:devid=0x0,ops=0x000000004d61fa17
+<6>[    2.865813] driver version:3.7.1_rk_0425_0428
+<6>[    2.866243] stk8baxx_reg_init: Initialize stk8ba53
+<6>[    2.866686] stk8baxx_sw_reset:org_addr=0x18
+<6>[    2.867259] stk8baxx_chk_for_addr:issue sw reset to 0x18, result=-6
+<6>[    2.870875] stk8baxx_chk_for_addr Revise I2C Address = 0x18
+<6>[    2.871866] stk8baxx_chk_for_addr:issue sw reset to 0x19, result=-6
+<6>[    2.875474] stk8baxx_chk_for_addr Revise I2C Address = 0x18
+<6>[    2.876498] stk8baxx_chk_for_addr:issue sw reset to 0x8, result=-6
+<6>[    2.880095] stk8baxx_chk_for_addr Revise I2C Address = 0x18
+<6>[    2.881085] stk8baxx_chk_for_addr:issue sw reset to 0x28, result=-6
+<6>[    2.884701] stk8baxx_chk_for_addr Revise I2C Address = 0x18
+<6>[    2.885699] stk8baxx_chk_for_addr:issue sw reset to 0xb, result=-6
+<6>[    2.889343] stk8baxx_chk_for_addr Revise I2C Address = 0x18
+<3>[    2.890341] stk8baxx_reg_init:failed to write reg 0x11, error=-6
+<3>[    2.890890] sensor_init:stk8baxx initialization failed
+<3>[    2.891370] gsensor_stk8baxx 0-0018: sensor_initial:fail to init sensor
+<3>[    2.891978] gsensor_stk8baxx 0-0018: sensor_chip_init:fail to init sensor
+<3>[    2.892635] i2c i2c-0: sensor_probe failed -517
+<3>[    2.892635]
+<6>[    2.893660] gsensor_ATK8baxx 0-000f: sensor_register_device: gs_ATK8baxx, id = 34
+<6>[    2.894355] i2c i2c-0: sensor_probe: gs_ATK8baxx,00000000930f278e
+<6>[    2.894987] gsensor_ATK8baxx 0-000f: sensor_chip_init:gs_ATK8baxx:devid=0x0,ops=0x0000000030a928cc
+<6>[    2.895798] driver version:3.7.1_rk_0425_0428
+<6>[    2.896242] ATK8baxx_reg_init: Initialize ATK8ba53-5201
+<6>[    2.896903] ATK8baxx_sw_reset:issue sw reset result=-6
+<3>[    2.977613] ATK8baxx_reg_init:failed to write reg 0x11, error=-6
+<3>[    2.978178] sensor_init:ATK8baxx initialization failed
+<3>[    2.978658] gsensor_ATK8baxx 0-000f: sensor_initial:fail to init sensor
+<3>[    2.979316] gsensor_ATK8baxx 0-000f: sensor_chip_init:fail to init sensor
+<3>[    2.979943] i2c i2c-0: sensor_probe failed -517
+<3>[    2.979943]
+<6>[    2.980973] gsensor_msa 0-0062: sensor_register_device: msa, id = 35
+<6>[    2.981566] i2c i2c-0: sensor_probe: gs_msa311,00000000063913c2
+<6>[    2.982170] gsensor_msa 0-0062: sensor_chip_init:gs_msa311:devid=0x0,ops=0x00000000b286556a
+<6>[    3.008216] input: msa as /devices/virtual/input/input2
+<6>[    3.009243] input: gsensor as /devices/platform/ff180000.i2c/i2c-0/0-0062/input/input3
+<6>[    3.010230] gsensor_msa 0-0062: sensor_irq_init:use polling,delay=30 ms
+<6>[    3.011042] gsensor_msa 0-0062: sensor_misc_device_register:miscdevice: mma8452_daemon
+<6>[    3.011769] gsensor_msa 0-0062: sensor_probe:initialized ok,sensor name:msa,type:2,id=35
+<6>[    3.011769]
+<6>[    3.015406] rk628-csi-v4l2 2-0050: RK628 I2C driver version: 00.01.00
+<6>[    3.051428] rk628-csi-v4l2 2-0050: RK628 MCU + I2C Mode
+<6>[    3.052972] rk628-csi-v4l2 2-0050: rk628 version is: RK628F/H (20230321)
+<6>[    3.055658] rk628-csi-v4l2 2-0050: hason test6
+<6>[    3.056163] rk628-csi-v4l2 2-0050: hason test7
+<6>[    3.059720] rk628-csi-v4l2 2-0050: hason test8
+<6>[    3.060147] rk628-csi-v4l2 2-0050: hason renjun1
+<6>[    3.369812] rk628-csi-v4l2 2-0050: mipi dphy0 hs config, manual: false
+<6>[    3.518416] rk628-csi-v4l2 2-0050: mipi dphy1 hs config, manual: false
+<6>[    3.725307] rk628-csi-v4l2 2-0050: hason test10
+<6>[    3.726779] m00_b_rk628-csi 2-0050: rk628-csi-v4l2 found @ 0xa0 (rk3x-i2c)
+<6>[    3.729406] iommu: Adding device ff4a0000.rkisp1 to group 4
+<6>[    3.729964] rkisp1 ff4a0000.rkisp1: Linked as a consumer to ff4a8000.iommu
+<6>[    3.730833] rkisp1 ff4a0000.rkisp1: rkisp1 driver version: v00.01.05
+<4>[    3.731419] hason rkisp1 driver version: v00.01.05
+<4>[    3.732500] rkisp1 ff4a0000.rkisp1: Entity type for entity rkisp1-isp-subdev was not initialized!
+<6>[    3.734772] rockchip-mipi-dphy-rx ff2f0000.mipi-dphy-rx0: match m00_b_rk628-csi 2-0050:bus type 4
+<6>[    3.736308] rkisp1: Async subdev notifier completed
+<6>[    3.738621] usbcore: registered new interface driver uvcvideo
+<6>[    3.739151] USB Video Class driver (1.1.1)
+<6>[    3.739941] rockchip-iodomain ff010000.syscon:io-domains: Linked as a consumer to regulator.7
+<6>[    3.740750] rockchip-iodomain ff010000.syscon:io-domains: pmuio2(3000000 uV) supplied by vcc3v0_pmu
+<6>[    3.741896] rockchip-iodomain ff140000.syscon:io-domains: Linked as a consumer to regulator.4
+<6>[    3.742735] rockchip-iodomain ff140000.syscon:io-domains: vccio6(1800000 uV) supplied by vcc_1v8
+<6>[    3.743689] rockchip-iodomain ff140000.syscon:io-domains: vccio1(1800000 uV) supplied by vcc_1v8
+<6>[    3.744601] rockchip-iodomain ff140000.syscon:io-domains: Linked as a consumer to regulator.3
+<6>[    3.745393] rockchip-iodomain ff140000.syscon:io-domains: vccio2(3300000 uV) supplied by vcc_3v3
+<6>[    3.746348] rockchip-iodomain ff140000.syscon:io-domains: vccio3(3300000 uV) supplied by vcc_3v3
+<6>[    3.747284] rockchip-iodomain ff140000.syscon:io-domains: vccio4(3300000 uV) supplied by vcc_3v3
+<6>[    3.748202] rockchip-iodomain ff140000.syscon:io-domains: vccio5(3300000 uV) supplied by vcc_3v3
+<4>[    3.750568] __power_supply_register: Expected proper parent device for 'test_ac'
+<4>[    3.751564] __power_supply_register: Expected proper parent device for 'test_battery'
+<4>[    3.752829] thermal thermal_zone2: power_allocator: sustainable_power will be estimated
+<4>[    3.753710] __power_supply_register: Expected proper parent device for 'test_usb'
+<4>[    3.755708] rockchip-thermal ff280000.tsadc: Missing tshut mode property, using default (cru)
+<4>[    3.756545] rockchip-thermal ff280000.tsadc: Missing tshut-polarity property, using default (low)
+<6>[    3.760110] rockchip-thermal ff280000.tsadc: tsadc is probed successfully!
+<6>[    3.761992] device-mapper: uevent: version 1.0.3
+<6>[    3.763125] device-mapper: ioctl: 4.39.0-ioctl (2018-04-03) initialised: dm-devel@redhat.com
+<6>[    3.764214] device-mapper: verity-avb: AVB error handler initialized with vbmeta device:
+<6>[    3.764974] Bluetooth: HCI UART driver ver 2.3
+<6>[    3.765388] Bluetooth: HCI UART protocol H4 registered
+<6>[    3.766603] cpu cpu0: leakage=7
+<6>[    3.767067] cpu cpu0: Linked as a consumer to regulator.13
+<3>[    3.768305] vdd_arm: unsupportable voltage range: 950000-900000uV
+<3>[    3.768894] cpu cpu0: Failed to set pvtm_volt
+<6>[    3.770095] cpu cpu0: Dropping the link to regulator.13
+<6>[    3.771144] cpu cpu0: Linked as a consumer to regulator.13
+<6>[    3.771725] cpu cpu0: Dropping the link to regulator.13
+<6>[    3.772475] cpu cpu0: Linked as a consumer to regulator.13
+<6>[    3.773957] cpu cpu0: avs=0
+<7>[    3.774544] energy_model: Created perf domain 0-3
+<6>[    3.774602] cpu cpu0: l=-2147483648 h=2147483647 hyst=0 l_limit=0 h_limit=0 h_table=0
+<3>[    3.776768] cpu cpu0: failed to find power_model node
+<6>[    3.778735] sdhci: Secure Digital Host Controller Interface driver
+<6>[    3.779352] sdhci: Copyright(c) Pierre Ossman
+<6>[    3.779757] Synopsys Designware Multimedia Card Interface Driver
+<6>[    3.781511] dwmmc_rockchip ff370000.dwmmc: IDMAC supports 32-bit address mode.
+<6>[    3.782681] dwmmc_rockchip ff370000.dwmmc: Using internal DMA controller.
+<6>[    3.783320] dwmmc_rockchip ff370000.dwmmc: Version ID is 270a
+<6>[    3.783928] dwmmc_rockchip ff370000.dwmmc: DW MMC controller at irq 22,32 bit host data width,256 deep fifo
+<6>[    3.784992] dwmmc_rockchip ff370000.dwmmc: Linked as a consumer to regulator.11
+<6>[    3.785749] dwmmc_rockchip ff370000.dwmmc: Linked as a consumer to regulator.10
+<6>[    3.799870] mmc_host mmc0: Bus speed (slot 0) = 400000Hz (slot req 400000Hz, actual 400000HZ div = 0)
+<6>[    3.814417] dwmmc_rockchip ff380000.dwmmc: IDMAC supports 32-bit address mode.
+<6>[    3.815458] dwmmc_rockchip ff380000.dwmmc: Using internal DMA controller.
+<6>[    3.816127] dwmmc_rockchip ff380000.dwmmc: Version ID is 270a
+<6>[    3.816742] dwmmc_rockchip ff380000.dwmmc: DW MMC controller at irq 23,32 bit host data width,256 deep fifo
+<6>[    3.817771] dwmmc_rockchip ff380000.dwmmc: allocated mmc-pwrseq
+<6>[    3.818321] mmc_host mmc1: card is non-removable.
+<6>[    4.160010] mmc_host mmc1: Bus speed (slot 0) = 400000Hz (slot req 400000Hz, actual 400000HZ div = 0)
+<6>[    4.174283] dwmmc_rockchip ff390000.dwmmc: IDMAC supports 32-bit address mode.
+<6>[    4.175348] dwmmc_rockchip ff390000.dwmmc: Using internal DMA controller.
+<6>[    4.176329] dwmmc_rockchip ff390000.dwmmc: Version ID is 270a
+<6>[    4.176928] dwmmc_rockchip ff390000.dwmmc: DW MMC controller at irq 24,32 bit host data width,256 deep fifo
+<6>[    4.178035] mmc_host mmc2: card is non-removable.
+<6>[    4.189987] mmc_host mmc2: Bus speed (slot 0) = 400000Hz (slot req 400000Hz, actual 400000HZ div = 0)
+<6>[    4.203212] sdhci-pltfm: SDHCI platform and OF driver helper
+<6>[    4.206683] cryptodev: driver 1.12 loaded.
+<6>[    4.207143] hidraw: raw HID events driver (C) Jiri Kosina
+<6>[    4.208810] mmc_host mmc1: Bus speed (slot 0) = 100000000Hz (slot req 100000000Hz, actual 100000000HZ div = 0)
+<6>[    4.211055] usbcore: registered new interface driver usbhid
+<6>[    4.211582] usbhid: USB HID core driver
+<6>[    4.212030] ion_device_add_heap: ion_system_contig_heap id=0 type=1
+<6>[    4.212961] ion_device_add_heap: ion_system_heap id=1 type=0
+<6>[    4.213490] ion_device_add_heap: reserved id=2 type=4
+<6>[    4.214452] ashmem: initialized
+<5>[    4.216240] rockchip,dmcdbg dmcdbg: current ATF ddr_debug_func version 0x101.
+<6>[    4.218486] rockchip-saradc ff288000.saradc: Linked as a consumer to regulator.8
+<6>[    4.221005] dwmmc_rockchip ff380000.dwmmc: Successfully tuned phase to 135
+<6>[    4.221634] optee: probing for conduit method from DT.
+<6>[    4.222137] optee: revision 3.13 (d8408790)
+<6>[    4.222572] mmc1: new ultra high speed SDR104 SDIO card at address 0001
+<6>[    4.222760] optee: initialized driver
+<3>[    4.223904] rknandbase v1.2 2021-01-07
+<6>[    4.224784] rknand ff3b0000.nandc: rknand_probe clk rate = 150000000
+<4>[    4.225838] ftl_init fffffffe
+<3>[    4.226144] rk_ftl_init fail
+<6>[    4.226936] usbcore: registered new interface driver snd-usb-audio
+<4>[    4.228831] hason rockchip_dummy_codec_probe
+<4>[    4.229406] hason rockchip_dummy_codec_probe
+<6>[    4.234801] mmc_host mmc2: Bus speed (slot 0) = 37500000Hz (slot req 37500000Hz, actual 37500000HZ div = 0)
+<6>[    4.236096] mmc2: new high speed MMC card at address 0001
+<6>[    4.236929] netem: version 1.3
+<6>[    4.238124] mmcblk2: mmc2:0001 K7XVMB 7.28 GiB
+<6>[    4.239483] mmcblk2boot0: mmc2:0001 K7XVMB partition 1 4.00 MiB
+<6>[    4.240855] mmcblk2boot1: mmc2:0001 K7XVMB partition 2 4.00 MiB
+<6>[    4.241581] u32 classifier
+<6>[    4.241879] mmcblk2rpmb: mmc2:0001 K7XVMB partition 3 512 KiB, chardev (236:0)
+<6>[    4.242853]     Actions configured
+<6>[    4.243926] xt_time: kernel timezone is -0000
+<6>[    4.244449] gre: GRE over IPv4 demultiplexor driver
+<6>[    4.244902] IPv4 over IPsec tunneling driver
+<6>[    4.246171] Initializing XFRM netlink socket
+<6>[    4.246604] IPsec XFRM device driver
+<6>[    4.247427] NET: Registered protocol family 10
+<6>[    4.249372] Segment Routing with IPv6
+<6>[    4.249872] mip6: Mobile IPv6
+<6>[    4.251046] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+<6>[    4.252637] NET: Registered protocol family 17
+<6>[    4.253088] NET: Registered protocol family 15
+<6>[    4.253248]  mmcblk2: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16
+<5>[    4.253604] Bridge firewalling registered
+<6>[    4.254838] Bluetooth: RFCOMM TTY layer initialized
+<6>[    4.255307] Bluetooth: RFCOMM socket layer initialized
+<6>[    4.255803] Bluetooth: RFCOMM ver 1.11
+<6>[    4.256205] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+<6>[    4.256697] Bluetooth: BNEP filters: protocol multicast
+<6>[    4.257186] Bluetooth: BNEP socket layer initialized
+<6>[    4.257645] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+<6>[    4.258193] Bluetooth: HIDP socket layer initialized
+<6>[    4.258685] l2tp_core: L2TP core driver, V2.0
+<6>[    4.259097] l2tp_ppp: PPPoL2TP kernel driver, V2.0
+<6>[    4.259616] [BT_RFKILL]: Enter rfkill_rk_init
+<6>[    4.260026] [WLAN_RFKILL]: Enter rfkill_wlan_init
+<6>[    4.260928] [WLAN_RFKILL]: Enter rfkill_wlan_probe
+<6>[    4.261414] [WLAN_RFKILL]: can't find rockchip,grf property
+<6>[    4.261933] [WLAN_RFKILL]: wlan_platdata_parse_dt: wifi_chip_type = AP6330
+<6>[    4.262567] [WLAN_RFKILL]: wlan_platdata_parse_dt: enable wifi power control.
+<6>[    4.263247] [WLAN_RFKILL]: wlan_platdata_parse_dt: wifi power controled by gpio.
+<6>[    4.263973] [WLAN_RFKILL]: wlan_platdata_parse_dt: WIFI,host_wake_irq = 5, flags = 0.
+<6>[    4.264703] [WLAN_RFKILL]: wlan_platdata_parse_dt: The ref_wifi_clk not found !
+<6>[    4.265378] [WLAN_RFKILL]: rfkill_wlan_probe: init gpio
+<6>[    4.265863] [WLAN_RFKILL]: rfkill_set_wifi_bt_power: 1
+<6>[    4.266357] [WLAN_RFKILL]: Exit rfkill_wlan_probe
+<6>[    4.267469] [BT_RFKILL]: bluetooth_platdata_parse_dt: get property: uart_rts_gpios = 51.
+<6>[    4.268245] [BT_RFKILL]: bluetooth_platdata_parse_dt: get property: BT,reset_gpio = 0.
+<6>[    4.268986] [BT_RFKILL]: bluetooth_platdata_parse_dt: get property: BT,wake_gpio = 1.
+<6>[    4.269747] [BT_RFKILL]: bluetooth_platdata_parse_dt: get property: BT,wake_host_irq = 7.
+<6>[    4.270512] [BT_RFKILL]: bluetooth_platdata_parse_dt: clk_get failed!!!.
+<6>[    4.271190] [BT_RFKILL]: Request irq for bt wakeup host
+<6>[    4.271766] [BT_RFKILL]: BT_WAKE_HOST IRQ fired
+<6>[    4.272222] [BT_RFKILL]: ** disable irq
+<6>[    4.272809] [BT_RFKILL]: bt_default device registered.
+<6>[    4.276716] registered taskstats version 1
+<5>[    4.277126] Loading compiled-in X.509 certificates
+<5>[    4.277807] Key type ._fscrypt registered
+<5>[    4.278198] Key type .fscrypt registered
+<5>[    4.278576] Key type fscrypt-provisioning registered
+<6>[    4.279606] pstore: Using compression: deflate
+<6>[    4.281042] rga: rga2_irq, irq = 36, match scheduler
+<6>[    4.282163] rga: rga2 hardware loaded successfully, hw_version:4.0.28610.
+<6>[    4.282863] rga: rga2 probe successfully
+<6>[    4.283617] rga2_mmu: IOMMU binding successfully, default mapping core[0x4]
+<6>[    4.284690] rga: Module initialized. v1.2.20
+<6>[    4.303651] vendor storage:20190527 ret = 0
+<6>[    4.319463] rockchip-drm display-subsystem: devfreq is not set
+<6>[    4.320613] rockchip-drm display-subsystem: bound ff460000.vop (ops vop_component_ops)
+<6>[    4.321482] rockchip-drm display-subsystem: bound ff470000.vop (ops vop_component_ops)
+<6>[    4.322285] rockchip-drm display-subsystem: bound ff140000.syscon:lvds (ops rockchip_lvds_component_ops)
+<6>[    4.323207] [drm] Supports vblank timestamp caching Rev 2 (21.10.2013).
+<6>[    4.323812] [drm] No driver support for vblank timestamp query.
+<6>[    4.328026] Freeing initrd memory: 52852K
+<6>[    4.330618] rockchip-drm display-subsystem: fb0:  frame buffer device
+<6>[    4.332101] [drm] Initialized rockchip 2.0.0 20140818 for display-subsystem on minor 0
+<4>[    4.333256] hason test adc_keys_probe
+<6>[    4.333800] input: adc-keys as /devices/platform/adc-keys/input/input4
+<6>[    4.335230] rockchip-dmc dmc: Linked as a consumer to regulator.2
+<3>[    4.335824] rockchip-dmc dmc: Failed to get ddr_leakage
+<6>[    4.336571] rockchip-dmc dmc: avs=0
+<5>[    4.336912] rockchip-dmc dmc: current ATF version 0x106!
+<5>[    4.337407] rockchip-dmc dmc: read tf version 0x106!
+<3>[    4.339527] rockchip-dmc dmc: failed to get vop bandwidth to dmc rate
+<3>[    4.340126] rockchip-dmc dmc: failed to get vop pn to msch rl
+<6>[    4.340830] rockchip-dmc dmc: l=-2147483648 h=2147483647 hyst=0 l_limit=0 h_limit=0 h_table=0
+<6>[    4.344434] asoc-simple-card rockchip-i2s-sound: dummy-codec <-> ff070000.i2s mapping ok
+<6>[    4.348418] asoc-simple-card hdmi-in-sound: hdmi-codec <-> ff080000.i2s mapping ok
+<4>[    4.352772] It doesn't contain Rogue gpu
+<3>[    4.353664] rockchip_headset rk-headset: Can not read property headset_gpio
+<4>[    4.354344] rockchip_headset: probe of rk-headset failed with error -2
+<5>[    4.355428] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+<5>[    4.357891] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+<4>[    4.358676] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+<6>[    4.359520] cfg80211: failed to load regulatory.db
+<4>[    4.360647] rockchip-pm rockchip-suspend: not set pwm-regulator-config
+<6>[    4.361923] I : [File] : drivers/gpu/arm/mali400/mali/linux/mali_kernel_linux.c; [Line] : 417; [Func] : mali_module_init(); svn_rev_string_from_arm of this mali_ko is '', rk_ko_ver is '5', built at '16:47:12', on 'Jul 24 2025'.
+<4>[    4.364126] Mali:
+<4>[    4.364129] Mali device driver loaded
+<6>[    4.364668] rkisp1 ff4a0000.rkisp1: clear unready subdev num: 0
+<6>[    4.365362] ALSA device list:
+<6>[    4.365640]   #0: rockchip,rockchip-i2s-sound
+<6>[    4.366072]   #1: rockchip,hdmiin
+<3>[    4.366449] Warning: unable to open an initial console.
+<6>[    4.369087] Freeing unused kernel memory: 4160K
+<6>[    4.369628] Run /init as init process
+<14>[    4.498476] init: init first stage started!
+<14>[    4.499050] init: Unable to open /lib/modules, skipping module loading.
+<14>[    4.499799] init: First stage mount skipped (recovery mode)
+<14>[    4.500955] init: [libfs_mgr]ReadFstabFromDt(): failed to read fstab from dt
+<14>[    4.503156] init: Using Android DT directory /proc/device-tree/firmware/android/
+<14>[    4.503932] init: Skipped setting INIT_AVB_VERSION (not vbmeta compatible)
+<14>[    4.635064] init: Skipping mount of system_ext, system is not dynamic.
+<14>[    4.635863] init: Opening SELinux policy
+<14>[    4.640201] init: Loading SELinux policy
+<6>[    4.681438] SELinux:  Permission nlmsg_getneigh in class netlink_route_socket not defined in policy.
+<6>[    4.682756] SELinux: the above unknown classes and permissions will be denied
+<6>[    4.683515] SELinux:  policy capability network_peer_controls=1
+<6>[    4.684064] SELinux:  policy capability open_perms=1
+<6>[    4.684525] SELinux:  policy capability extended_socket_class=1
+<6>[    4.685072] SELinux:  policy capability always_check_network=0
+<6>[    4.685611] SELinux:  policy capability cgroup_seclabel=0
+<6>[    4.686133] SELinux:  policy capability nnp_nosuid_transition=1
+<5>[    4.908777] audit: type=1403 audit(4.903:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+<14>[    4.917705] selinux: SELinux: Loaded file_contexts
+<14>[    4.918174] selinux:
+<14>[    5.051181] init: init second stage started!
+<14>[    5.163004] init: Using Android DT directory /proc/device-tree/firmware/android/
+<11>[    5.165909] init: Init cannot set 'ro.boot.console' to 'ttyFIQ0': Read-only property was already set
+<11>[    5.166900] init: Init cannot set 'ro.boot.wificountrycode' to 'CN': Read-only property was already set
+<11>[    5.167833] init: Init cannot set 'ro.boot.hardware' to 'rk30board': Read-only property was already set
+<11>[    5.168770] init: Init cannot set 'ro.boot.boot_devices' to 'ff390000.dwmmc,ff3b0000.nandc,ff390000.mmc': Read-only property was already set
+<11>[    5.170049] init: Init cannot set 'ro.boot.selinux' to 'permissive': Read-only property was already set
+<11>[    5.184489] init: Do not have permissions to set 'http://www.google.com/webhp?client' to '' in property file '/prop.default': Illegal property name
+<11>[    5.185782] init: Do not have permissions to set '{CID}&amp;source' to 'android-home' in property file '/prop.default': Illegal property name
+<12>[    5.187083] init: Overriding previous property 'vendor.hwc.compose_policy':'0' with new value '6'
+<5>[    5.418366] audit: type=1400 audit(5.413:3): avc:  denied  { sys_nice } for  pid=93 comm="ueventd" capability=23  scontext=u:r:ueventd:s0 tcontext=u:r:ueventd:s0 tclass=capability permissive=1
+<14>[    5.418769] ueventd: ueventd started!
+<14>[    5.428160] selinux: SELinux: Loaded file_contexts
+<14>[    5.428627] selinux:
+<14>[    5.429229] ueventd: Parsing file /system/etc/ueventd.rc...
+<14>[    5.429981] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+<14>[    5.430637] ueventd: Added '/odm/etc/ueventd.rc' to import list
+<14>[    5.432060] ueventd: Parsing file /vendor/etc/ueventd.rc...
+<14>[    5.432755] ueventd: Unable to read config file '/vendor/etc/ueventd.rc': open() failed: No such file or directory
+<14>[    5.433818] ueventd: Parsing file /odm/etc/ueventd.rc...
+<14>[    5.434437] ueventd: Unable to read config file '/odm/etc/ueventd.rc': open() failed: No such file or directory
+<6>[    6.411173] file system registered
+<12>[    6.451127] charger: Charger uses system defaults.
+<12>[    6.454066] healthd: BatteryCurrentNowPath not found
+<12>[    6.454554] healthd: BatteryCycleCountPath not found
+<5>[    6.455534] audit: type=1400 audit(6.450:4): avc:  denied  { wake_alarm } for  pid=100 comm="charger" capability=35  scontext=u:r:charger:s0 tcontext=u:r:charger:s0 tclass=capability2 permissive=1
+<12>[    6.461267] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<5>[    6.574656] audit: type=1400 audit(6.570:5): avc:  denied  { create } for  pid=101 comm="recovery" name="ttyFIQ0" scontext=u:r:recovery:s0 tcontext=u:object_r:device:s0 tclass=file permissive=1
+<6>[    6.593225] EXT4-fs (mmcblk2p10): mounted filesystem with ordered data mode. Opts:
+<6>[    6.722857] Freeing drm_logo memory: 2304K
+<4>[    7.126671] EXT4-fs (mmcblk2p11): Ignoring removed nomblk_io_submit option
+<6>[    7.140011] EXT4-fs (mmcblk2p11): recovery complete
+<6>[    7.141473] EXT4-fs (mmcblk2p11): mounted filesystem with ordered data mode. Opts: errors=remount-ro,nomblk_io_submit
+<6>[    7.163813] EXT4-fs (mmcblk2p11): mounted filesystem with ordered data mode. Opts:
+<4>[    7.169974] EXT4-fs (mmcblk2p14): Ignoring removed nomblk_io_submit option
+<6>[    7.173496] EXT4-fs (mmcblk2p14): recovery complete
+<6>[    7.173969] EXT4-fs (mmcblk2p14): mounted filesystem with ordered data mode. Opts: errors=remount-ro,nomblk_io_submit
+<6>[    7.204020] EXT4-fs (mmcblk2p14): mounted filesystem with ordered data mode. Opts:
+<5>[    7.206058] audit: type=1400 audit(7.200:6): avc:  denied  { open } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:aac_drc_prop:s0" dev="tmpfs" ino=11212 scontext=u:r:recovery:s0 tcontext=u:object_r:aac_drc_prop:s0 tclass=file permissive=1
+<5>[    7.208170] audit: type=1400 audit(7.203:7): avc:  denied  { getattr } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:aac_drc_prop:s0" dev="tmpfs" ino=11212 scontext=u:r:recovery:s0 tcontext=u:object_r:aac_drc_prop:s0 tclass=file permissive=1
+<5>[    7.210373] audit: type=1400 audit(7.203:8): avc:  denied  { map } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:aac_drc_prop:s0" dev="tmpfs" ino=11212 scontext=u:r:recovery:s0 tcontext=u:object_r:aac_drc_prop:s0 tclass=file permissive=1
+<4>[    7.211427] audit: audit_backlog=65 > audit_backlog_limit=64
+<5>[    7.212472] audit: type=1400 audit(7.203:9): avc:  denied  { open } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=11215 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+<5>[    7.212479] audit: type=1400 audit(7.203:10): avc:  denied  { getattr } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=11215 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+<5>[    7.212487] audit: type=1400 audit(7.203:11): avc:  denied  { map } for  pid=101 comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=11215 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+<6>[    7.231123] read descriptors
+<6>[    7.232221] read strings
+<6>[    7.238921] dwc2 ff300000.usb: bound driver configfs-gadget
+<6>[   26.518676] dwc2 ff300000.usb: new device is high-speed
+<6>[   26.556619] dwc2 ff300000.usb: new address 14
+<6>[   26.577409] android_work: sent uevent USB_STATE=CONNECTED
+<6>[   26.624062] configfs-gadget gadget: high-speed config #1: b
+<6>[   26.626143] android_work: sent uevent USB_STATE=CONFIGURED
+<12>[   66.463534] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<12>[  126.463119] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<4>[  165.183570] kauditd_printk_skb: 451 callbacks suppressed
+<5>[  165.183579] audit: type=1400 audit(165.176:461): avc:  denied  { read } for  pid=138 comm="cat" name="devices" dev="proc" ino=4026532000 scontext=u:r:shell:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=1
+<5>[  165.185783] audit: type=1400 audit(165.176:462): avc:  denied  { open } for  pid=138 comm="cat" path="/proc/devices" dev="proc" ino=4026532000 scontext=u:r:shell:s0 tcontext=u:object_r:proc:s0 tclass=file permissive=1
+<12>[  186.463171] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<12>[  246.463149] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<5>[  275.650182] audit: type=1400 audit(275.643:463): avc:  denied  { search } for  pid=146 comm="cat" name="ff390000.dwmmc" dev="sysfs" ino=5765 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_mmc:s0 tclass=dir permissive=1
+<5>[  275.651968] audit: type=1400 audit(275.643:464): avc:  denied  { read } for  pid=146 comm="cat" name="size" dev="sysfs" ino=22181 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_mmc:s0 tclass=file permissive=1
+<5>[  275.653724] audit: type=1400 audit(275.643:465): avc:  denied  { open } for  pid=146 comm="cat" path="/sys/devices/platform/ff390000.dwmmc/mmc_host/mmc2/mmc2:0001/block/mmcblk2/mmcblk2p15/size" dev="sysfs" ino=22181 scontext=u:r:shell:s0 tcontext=u:object_r:sysfs_mmc:s0 tclass=file permissive=1
+<12>[  306.463102] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<12>[  366.463089] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<12>[  426.463081] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<5>[  439.025041] audit: type=1400 audit(439.016:466): avc:  denied  { getattr } for  pid=164 comm="ls" path="/metadata/gsi" dev="mmcblk2p11" ino=22 scontext=u:r:shell:s0 tcontext=u:object_r:gsi_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.842072] audit: type=1400 audit(443.833:467): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/apex" dev="mmcblk2p11" ino=19 scontext=u:r:shell:s0 tcontext=u:object_r:apex_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.844001] audit: type=1400 audit(443.836:468): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/watchdog" dev="mmcblk2p11" ino=18 scontext=u:r:shell:s0 tcontext=u:object_r:watchdog_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.845967] audit: type=1400 audit(443.836:469): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/bootstat" dev="mmcblk2p11" ino=14 scontext=u:r:shell:s0 tcontext=u:object_r:metadata_bootstat_file:s0 tclass=dir permissive=1
+<5>[  443.847901] audit: type=1400 audit(443.836:470): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/password_slots" dev="mmcblk2p11" ino=13 scontext=u:r:shell:s0 tcontext=u:object_r:password_slot_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.849966] audit: type=1400 audit(443.836:471): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/vold" dev="mmcblk2p11" ino=12 scontext=u:r:shell:s0 tcontext=u:object_r:vold_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.851846] audit: type=1400 audit(443.836:472): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/staged-install" dev="mmcblk2p11" ino=21 scontext=u:r:shell:s0 tcontext=u:object_r:staged_install_file:s0 tclass=dir permissive=1
+<5>[  443.853862] audit: type=1400 audit(443.836:473): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/userspacereboot" dev="mmcblk2p11" ino=17 scontext=u:r:shell:s0 tcontext=u:object_r:userspace_reboot_metadata_file:s0 tclass=dir permissive=1
+<5>[  443.855951] audit: type=1400 audit(443.840:474): avc:  denied  { getattr } for  pid=166 comm="ls" path="/metadata/ota" dev="mmcblk2p11" ino=15 scontext=u:r:shell:s0 tcontext=u:object_r:ota_metadata_file:s0 tclass=dir permissive=1
+<12>[  486.463060] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<4>[  519.460416] hason rmc test period=39326
+<4>[  519.463156] hason rmc test period=2204
+<4>[  520.589441] hason rmc test period=39329
+<4>[  520.592239] hason rmc test period=2233
+<4>[  521.546714] hason rmc test period=39361
+<4>[  521.549463] hason rmc test period=2238
+<4>[  522.105880] hason in gpio-key irq_timer,bdata->code=116
+<6>[  522.126507] EXT4-fs (mmcblk2p10): mounted filesystem with ordered data mode. Opts:
+<11>[  522.128942] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:101: Read-only property was already set
+<4>[  527.640956] hason rmc test period=39349
+<4>[  527.643757] hason rmc test period=2201
+<4>[  530.719471] hason rmc test period=39341
+<4>[  530.722396] hason rmc test period=2241
+<4>[  532.519205] hason in gpio-key irq_timer,bdata->code=116
+<4>[  534.018922] hason rmc test period=39346
+<4>[  534.021714] hason rmc test period=2225
+<4>[  534.125778] hason rmc test period=95106
+<4>[  534.128590] hason rmc test period=2234
+<4>[  535.151359] hason rmc test period=39366
+<4>[  535.154146] hason rmc test period=2208
+<4>[  535.608437] hason rmc test period=39355
+<4>[  535.611219] hason rmc test period=2208
+<4>[  535.844954] hason rmc test period=39347
+<4>[  535.847736] hason rmc test period=2230
+<4>[  535.951834] hason rmc test period=95070
+<4>[  535.954645] hason rmc test period=2236
+<4>[  536.058679] hason rmc test period=95075
+<4>[  536.061431] hason rmc test period=2218
+<4>[  536.165513] hason rmc test period=95064
+<4>[  536.168310] hason rmc test period=2203
+<4>[  536.272357] hason rmc test period=95075
+<4>[  536.275156] hason rmc test period=2200
+<4>[  536.379246] hason rmc test period=95073
+<4>[  536.382003] hason rmc test period=2202
+<4>[  536.486099] hason rmc test period=95064
+<4>[  536.488883] hason rmc test period=2202
+<4>[  536.592789] hason rmc test period=95074
+<4>[  536.595550] hason rmc test period=2215
+<4>[  538.130472] hason rmc test period=39353
+<4>[  538.133282] hason rmc test period=2250
+<4>[  538.237405] hason rmc test period=95088
+<4>[  538.240211] hason rmc test period=2232
+<4>[  538.344211] hason rmc test period=95086
+<4>[  538.346946] hason rmc test period=2205
+<4>[  539.982081] hason rmc test period=39325
+<4>[  539.984879] hason rmc test period=2206
+<4>[  540.483516] hason rmc test period=39335
+<4>[  540.486316] hason rmc test period=2224
+<4>[  540.731760] hason rmc test period=39342
+<4>[  540.734541] hason rmc test period=2208
+<4>[  540.965419] hason rmc test period=39368
+<4>[  540.968200] hason rmc test period=2231
+<4>[  541.658928] hason rmc test period=39336
+<4>[  541.661741] hason rmc test period=2234
+<4>[  542.080880] hason rmc test period=39360
+<4>[  542.083692] hason rmc test period=2243
+<4>[  542.681709] hason rmc test period=39357
+<4>[  542.684510] hason rmc test period=2227
+<4>[  543.009374] hason rmc test period=39343
+<4>[  543.012175] hason rmc test period=2234
+<4>[  543.135729] hason rmc test period=114710
+<4>[  543.140873] hason rmc test period=4460
+<4>[  543.141992] hason rmc test period=526
+<4>[  543.143128] hason rmc test period=532
+<4>[  543.144242] hason rmc test period=529
+<4>[  543.145366] hason rmc test period=529
+<4>[  543.146450] hason rmc test period=529
+<4>[  543.147612] hason rmc test period=535
+<4>[  543.148746] hason rmc test period=548
+<4>[  543.149859] hason rmc test period=519
+<4>[  543.152099] hason rmc test period=1661
+<4>[  543.154340] hason rmc test period=1645
+<4>[  543.156577] hason rmc test period=1648
+<4>[  543.158817] hason rmc test period=1645
+<4>[  543.161060] hason rmc test period=1647
+<4>[  543.163237] hason rmc test period=1663
+<4>[  543.165540] hason rmc test period=1661
+<4>[  543.167680] hason rmc test period=1646
+<4>[  543.168832] hason rmc test period=535
+<4>[  543.171151] hason rmc test period=1652
+<4>[  543.172264] hason rmc test period=535
+<4>[  543.173386] hason rmc test period=545
+<4>[  543.174512] hason rmc test period=551
+<4>[  543.175636] hason rmc test period=546
+<4>[  543.176758] hason rmc test period=546
+<4>[  543.177884] hason rmc test period=533
+<4>[  543.180069] hason rmc test period=1645
+<4>[  543.181246] hason rmc test period=522
+<4>[  543.183494] hason rmc test period=1664
+<4>[  543.185735] hason rmc test period=1655
+<4>[  543.187964] hason rmc test period=1653
+<4>[  543.190199] hason rmc test period=1664
+<4>[  543.192449] hason rmc test period=1665
+<4>[  543.194680] hason rmc test period=1656
+<4>[  543.242981] hason rmc test period=39340
+<4>[  543.245771] hason rmc test period=2231
+<4>[  543.476521] hason rmc test period=39362
+<4>[  543.479316] hason rmc test period=2244
+<4>[  543.854464] hason rmc test period=39347
+<4>[  543.857265] hason rmc test period=2217
+<4>[  544.252884] hason rmc test period=39344
+<4>[  544.255685] hason rmc test period=2218
+<4>[  545.815710] hason rmc test period=63839
+<4>[  545.820740] hason rmc test period=4464
+<4>[  545.821873] hason rmc test period=547
+<4>[  545.823007] hason rmc test period=523
+<4>[  545.824114] hason rmc test period=541
+<4>[  545.825235] hason rmc test period=545
+<4>[  545.826378] hason rmc test period=547
+<4>[  545.827493] hason rmc test period=539
+<4>[  545.828607] hason rmc test period=547
+<4>[  545.829732] hason rmc test period=551
+<4>[  545.831973] hason rmc test period=1665
+<4>[  545.834196] hason rmc test period=1664
+<4>[  545.836460] hason rmc test period=1679
+<4>[  545.838690] hason rmc test period=1654
+<4>[  545.840930] hason rmc test period=1666
+<4>[  545.843168] hason rmc test period=1661
+<4>[  545.845410] hason rmc test period=1664
+<4>[  545.847649] hason rmc test period=1648
+<4>[  545.849826] hason rmc test period=1664
+<4>[  545.852128] hason rmc test period=1670
+<4>[  545.853254] hason rmc test period=549
+<4>[  545.854376] hason rmc test period=548
+<4>[  545.855498] hason rmc test period=556
+<4>[  545.856622] hason rmc test period=558
+<4>[  545.857748] hason rmc test period=551
+<4>[  545.858796] hason rmc test period=550
+<4>[  545.859983] hason rmc test period=554
+<4>[  545.861117] hason rmc test period=570
+<4>[  545.863357] hason rmc test period=1667
+<4>[  545.865599] hason rmc test period=1672
+<4>[  545.867837] hason rmc test period=1667
+<4>[  545.870078] hason rmc test period=1668
+<4>[  545.872317] hason rmc test period=1671
+<4>[  545.874565] hason rmc test period=1671
+<12>[  546.458560] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<4>[  547.602645] hason in gpio-key irq_timer,bdata->code=116
+<4>[  549.822646] hason in gpio-key irq_timer,bdata->code=116
+<4>[  551.105980] hason in gpio-key irq_timer,bdata->code=116
+<4>[  551.575834] hason in gpio-key irq_timer,bdata->code=116
+<4>[  551.985119] hason rmc test period=39352
+<4>[  551.987920] hason rmc test period=2217
+<4>[  552.218705] hason rmc test period=39344
+<4>[  552.221504] hason rmc test period=2226
+<4>[  552.762540] hason in gpio-key irq_timer,bdata->code=116
+<4>[  553.395914] hason in gpio-key irq_timer,bdata->code=116
+<4>[  553.819100] hason rmc test period=39335
+<4>[  553.821890] hason rmc test period=2233
+<4>[  554.099506] hason rmc test period=39377
+<4>[  554.102317] hason rmc test period=2255
+<4>[  555.592489] hason in gpio-key irq_timer,bdata->code=116
+<4>[  556.472541] hason in gpio-key irq_timer,bdata->code=116
+<4>[  557.276977] hason rmc test period=39368
+<4>[  557.279899] hason rmc test period=2231
+<4>[  557.742539] hason in gpio-key irq_timer,bdata->code=116
+<4>[  558.270272] hason rmc test period=39364
+<4>[  558.273081] hason rmc test period=2231
+<4>[  559.006577] hason rmc test period=39349
+<4>[  559.009339] hason rmc test period=2231
+<4>[  559.567739] hason rmc test period=39338
+<4>[  559.570549] hason rmc test period=2215
+<4>[  560.089205] hason in gpio-key irq_timer,bdata->code=116
+<4>[  560.748469] hason rmc test period=39360
+<4>[  560.751290] hason rmc test period=2253
+<4>[  561.520147] hason rmc test period=39340
+<4>[  561.522947] hason rmc test period=2237
+<4>[  561.882670] hason rmc test period=39365
+<4>[  561.885472] hason rmc test period=2233
+<4>[  562.629245] hason in gpio-key irq_timer,bdata->code=116
+<4>[  563.204285] hason rmc test period=39352
+<4>[  563.207036] hason rmc test period=2241
+<4>[  563.812399] hason rmc test period=39354
+<4>[  563.815199] hason rmc test period=2232
+<4>[  564.748114] hason rmc test period=39349
+<4>[  564.750921] hason rmc test period=2236
+<12>[  606.463013] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<12>[  666.463067] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<4>[  718.665975] hason in gpio-key irq_timer,bdata->code=116
+<12>[  726.462987] healthd: battery l=50 v=3 t=2.6 h=2 st=3 fc=100 chg=au
+<4>[  743.253117] hason rmc test period=39317
+<4>[  743.255894] hason rmc test period=2212
+<4>[  743.872543] hason in gpio-key irq_timer,bdata->code=116
+<4>[  744.589628] hason rmc test period=39303
+<4>[  744.592412] hason rmc test period=2199
+<3>[  744.751900] rockchip-vop ff460000.vop: [drm:vop_crtc_atomic_flush] *ERROR* VOP vblank IRQ stuck for 10 ms
+<4>[  744.892462] hason in gpio-key irq_timer,bdata->code=116
+<6>[  752.916628] EXT4-fs (mmcblk2p10): mounted filesystem with ordered data mode. Opts:
+<11>[  752.918895] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:101: Read-only property was already set
+<6>[  754.047760] EXT4-fs (mmcblk2p10): mounted filesystem with ordered data mode. Opts:
+<11>[  754.049667] init: Unable to set property 'ro.boottime.init.mount.cache' from uid:0 gid:0 pid:101: Read-only property was already set
+#
